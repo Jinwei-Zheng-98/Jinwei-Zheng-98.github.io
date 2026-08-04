@@ -28,8 +28,7 @@ latest_posts:
 ---
 
 I am a Ph.D. student in cryptography at [Télécom Paris](https://www.telecom-paris.fr/),
-[Institut Polytechnique de Paris](https://www.ip-paris.fr/en), supervised by
-Prof. Duong Hieu Phan and Dr. Weiqiang Wen.
+[Institut Polytechnique de Paris](https://www.ip-paris.fr/en).
 
 Before joining Télécom Paris, I received my M.Sc. degree from the
 Academy of Mathematics and Systems Science, Chinese Academy of Sciences,

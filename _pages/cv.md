@@ -12,7 +12,6 @@ You can [download my full CV]({{ '/assets/pdf/Jinwei_Zheng_CV.pdf' | relative_ur
 ## Education
 
 - **Ph.D. in Cryptography**, Télécom Paris, Institut Polytechnique de Paris, 2024-present.
-  Supervised by Prof. Duong Hieu Phan and Dr. Weiqiang Wen.
 - **M.Sc.**, Academy of Mathematics and Systems Science, Chinese Academy of Sciences, 2020-2023.
 - **B.Sc. in Pure Mathematics**, School of Mathematical Sciences, Soochow University, 2016-2020.
 
