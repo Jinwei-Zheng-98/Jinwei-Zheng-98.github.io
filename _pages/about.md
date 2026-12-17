@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Student in Cryptography at <a href='https://www.telecom-paris.fr/'>Télécom Paris</a>
+subtitle: Ph.D. in Cryptography
 
 profile:
   align: right
@@ -27,8 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in cryptography at [Télécom Paris](https://www.telecom-paris.fr/),
-[Institut Polytechnique de Paris](https://www.ip-paris.fr/en).
+I earned my Ph.D. in cryptography at [Télécom Paris](https://www.telecom-paris.fr/)
+([Institut Polytechnique de Paris](https://www.ip-paris.fr/en)) in 2026.
 
 Before joining Télécom Paris, I received my M.Sc. degree from the
 Academy of Mathematics and Systems Science, Chinese Academy of Sciences,
