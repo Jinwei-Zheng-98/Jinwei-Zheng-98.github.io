@@ -27,7 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-In February 2027, I will join [Inria Rennes](https://www.inria.fr/en) as a postdoctoral researcher.
+In February 2027, I will join the [CAPSULE team](https://www.irisa.fr/en/teams/capsule)
+at [Inria Rennes](https://www.inria.fr/en) as a postdoctoral researcher.
 I earned my Ph.D. in cryptography at [Télécom Paris](https://www.telecom-paris.fr/),
 [Institut Polytechnique de Paris](https://www.ip-paris.fr/en), in 2026.
 

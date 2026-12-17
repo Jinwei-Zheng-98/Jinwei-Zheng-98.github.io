@@ -11,7 +11,7 @@ You can [download my full CV]({{ '/assets/pdf/Jinwei_Zheng_CV.pdf' | relative_ur
 
 ## Upcoming position
 
-- **Postdoctoral Researcher**, Inria Rennes, starting February 2027.
+- **Postdoctoral Researcher**, [CAPSULE team](https://www.irisa.fr/en/teams/capsule), Inria Rennes, starting February 2027.
 
 ## Education
 
