@@ -9,6 +9,10 @@ description: Curriculum vitae of Jinwei Zheng.
 
 You can [download my full CV]({{ '/assets/pdf/Jinwei_Zheng_CV.pdf' | relative_url }}).
 
+## Upcoming position
+
+- **Postdoctoral Researcher**, Inria Rennes, starting February 2027.
+
 ## Education
 
 - **Ph.D. in Cryptography**, Télécom Paris, Institut Polytechnique de Paris, 2024-2026.
