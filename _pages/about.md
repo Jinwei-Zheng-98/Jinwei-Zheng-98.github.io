@@ -9,8 +9,9 @@ profile:
   image: profile.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>Inria Rennes</p>
-    <p>Starting February 2027</p>
+    <p>Télécom Paris</p>
+    <p>Institut Polytechnique de Paris</p>
+    <p>Palaiseau, France</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,8 +28,8 @@ latest_posts:
 ---
 
 In February 2027, I will join [Inria Rennes](https://www.inria.fr/en) as a postdoctoral researcher.
-I earned my Ph.D. in cryptography at [Télécom Paris](https://www.telecom-paris.fr/)
-([Institut Polytechnique de Paris](https://www.ip-paris.fr/en)) in 2026.
+I earned my Ph.D. in cryptography at [Télécom Paris](https://www.telecom-paris.fr/),
+[Institut Polytechnique de Paris](https://www.ip-paris.fr/en), in 2026.
 
 Before joining Télécom Paris, I received my M.Sc. degree from the
 Academy of Mathematics and Systems Science, Chinese Academy of Sciences,
